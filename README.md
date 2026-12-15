@@ -117,3 +117,29 @@ The final simulation successfully demonstrated 16-bit full-duplex SPI communicat
 ECE 520/L - System-on-Chip Design
 
 Design Project Part 1: SPI Master
+
+## Simulation Waveforms
+
+### SPI Clock Divider
+
+![Clock Divider](images/spi_clk_div_waveform.png)
+
+### SPI Shift Register
+
+![Shift Register](images/spi_shift_reg_waveform.png)
+
+### SPI Chip Select Controller
+
+![Chip Select Controller](images/spi_cs_ctrl_waveform.png)
+
+### SPI Finite State Machine
+
+![FSM Controller](images/spi_fsm_waveform.png)
+
+### Complete SPI Master Simulation
+
+![SPI Master](images/spi_master_waveform.png)
+
+### Final Verification Results
+
+![Simulation Results](images/spi_master_results.png)
